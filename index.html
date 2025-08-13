@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambz's Glass LLC - Expert Glazing & Fabrication Services</title>
+
+    <!-- Favicon link -->
+    <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Poppins (for the logo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@400&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide-react@latest/dist/lucide-react.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Google reCAPTCHA Script -->
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    
+
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .section-title {
+            font-weight: 800;
+            font-size: 2.5rem; /* 40px */
+            line-height: 1.2;
+        }
+        
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header / Navigation -->
+    <header class="bg-gradient-to-r from-blue-900 to-teal-500 shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center text-2xl font-bold">
+                <!-- SVG Icon -->
+                <svg class="w-8 h-8 mr-3" viewBox="-100 -110 200 220" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="iconGradientHeader" x1="50%" y1="0%" x2="50%" y2="100%">
+                      <stop offset="0%" stop-color="#87e7d1" />
+                      <stop offset="100%" stop-color="#28a9d6" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M 0 -100 L 86.6 -50 L 86.6 50 L 0 100 L -86.6 50 L -86.6 -50 Z M 0 -100 L 86.6 50 L -86.6 50 Z M 86.6 -50 L 0 100 L -86.6 -50 Z M 0 -100 L 0 100 M 86.6 -50 L -86.6 50 M 86.6 50 L -86.6 -50" stroke="url(#iconGradientHeader)" stroke-width="7" fill="none" />
+                </svg>
+                <!-- HTML Text with updated color -->
+                <span class="text-white">Ambz's Glass LLC.</span>
+            </a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <!-- Facebook Icon -->
+                <a href="https://www.facebook.com/profile.php?id=61577100214308" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white transition duration-300" aria-label="Facebook">
+                    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+                    </svg>
+                </a>
+                <a href="#about" class="text-slate-300 hover:text-white transition duration-300">About Us</a>
+                <a href="#services" class="text-slate-300 hover:text-white transition duration-300">Services</a>
+                <a href="#why-us" class="text-slate-300 hover:text-white transition duration-300">Why Choose Us</a>
+                <a href="#gallery" class="text-slate-300 hover:text-white transition duration-300">Gallery</a>
+                <a href="#contact" class="bg-teal-500 text-white px-4 py-2 rounded-md hover:bg-teal-600 transition duration-300">Contact Us</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-blue-900 border-t border-blue-800">
+            <a href="#about" class="block py-2 px-6 text-sm text-slate-300 hover:bg-blue-800 hover:text-white">About Us</a>
+            <a href="#services" class="block py-2 px-6 text-sm text-slate-300 hover:bg-blue-800 hover:text-white">Services</a>
+            <a href="#why-us" class="block py-2 px-6 text-sm text-slate-300 hover:bg-blue-800 hover:text-white">Why Choose Us</a>
+            <a href="#gallery" class="block py-2 px-6 text-sm text-slate-300 hover:bg-blue-800 hover:text-white">Gallery</a>
+            <a href="#contact" class="block py-3 px-6 text-sm bg-teal-500 text-white text-center rounded-b-md hover:bg-teal-600">Contact Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative text-white">
+        <!-- Background Image: Change the 'src' to your local image path -->
+        <img src="/img/hero-image-3.jpg" 
+             alt="Background image of a modern glass building"
+             class="absolute inset-0 w-full h-full object-cover z-0">
+        
+        <!-- Dark overlay for text readability -->
+        <div class="absolute inset-0 bg-black bg-opacity-60 z-10"></div>
+        
+        <!-- Hero Content -->
+        <div class="relative z-20 container mx-auto px-6 py-32 md:py-48 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Your Vision, Our Expertise in Glass</h1>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto md:mx-0">We provide expert fabrication and installation labor for commercial, residential, and industrial projects across the United States.</p>
+            <a href="#contact" class="bg-teal-600 text-white px-8 py-4 rounded-md text-lg font-semibold hover:bg-teal-700 transition duration-300">Get a Quote</a>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="/img/team-working.jpg" alt="Ambz's Glass team working on a project" class="rounded-lg shadow-xl w-full">
+                </div>
+                <div>
+                    <h2 class="section-title text-slate-900 mb-6">Leaders in Glazing Solutions</h2>
+                    <p class="text-slate-600 mb-4">
+                        At Ambz's Glass LLC, we pride ourselves on being a leading provider of skilled labor for the glazing industry. With an unwavering focus on quality, safety, and efficiency, we bring the most demanding architectural designs to life.
+                    </p>
+                    <p class="text-slate-600 mb-6">
+                        Our team of expert glaziers is highly trained and equipped to handle any challenge, from complex curtain walls to delicate architectural glass installations. Your project is in the safest, most capable hands.
+                    </p>
+                    <a href="#services" class="text-teal-600 font-semibold hover:underline">Explore Our Services &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-slate-900">Our Specialized Services</h2>
+                <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">We offer a full range of fabrication and installation services to meet all your glazing needs.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                <!-- Service List -->
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="layers" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Fabrication</h3>
+                    <p class="text-slate-600">Custom glass cutting, polishing, and preparation for your projects.</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="building-2" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Curtain Wall (Unitized & Stick)</h3>
+                    <p class="text-slate-600">Installation of glazing systems for building facades.</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="store" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Storefronts</h3>
+                    <p class="text-slate-600">Glass entrance and window systems for commercial spaces.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="shower-head" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Shower Enclosures</h3>
+                    <p class="text-slate-600">Custom installation of glass shower enclosures.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="sun" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Skylights</h3>
+                    <p class="text-slate-600">Installation and maintenance of overhead lighting systems.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="trash-2" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Replacement / Demolition</h3>
+                    <p class="text-slate-600">Safe removal and replacement of existing glass and glazing.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="gem" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Architectural Glass</h3>
+                    <p class="text-slate-600">Custom glass solutions for unique designs.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="shield" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Bullet Proof Glass</h3>
+                    <p class="text-slate-600">Installation of security glazing for maximum protection.</p>
+                </div>
+                 <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="droplets" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Caulking & Repair</h3>
+                    <p class="text-slate-600">Interior/Exterior caulking and sealant repair to prevent leaks.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="door-open" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Door Installation</h3>
+                    <p class="text-slate-600">Experts in YKK, Kawneer, Old Castle, TubeLite, and more.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="grip-vertical" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Glass Railings</h3>
+                    <p class="text-slate-600">Elegant and safe railing systems for stairs and balconies.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md service-card">
+                    <i data-lucide="construction" class="w-12 h-12 text-teal-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Panels, Sunshades & More</h3>
+                    <p class="text-slate-600">Installation of hollow metal frames, sunshades, brake metal, and panels.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="section-title mb-4">The Reliable Partner for Your Project</h2>
+                <p class="mt-4 text-lg text-slate-300 max-w-3xl mx-auto">Our commitment to excellence sets us apart.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+                <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="users" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Experienced Team</h3>
+                    <p class="text-slate-400">We have 50 glaziers with 5-12 years of experience. A robust and reliable team ready for any challenge.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="award" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Certified & Trained</h3>
+                    <p class="text-slate-400">All our employees are OSHA certified (10/30) and Lift Trained.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="umbrella" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Fully Insured</h3>
+                    <p class="text-slate-400">Fully Insured ($5 Million Umbrella) | Comercial General Liability ($2 Million Each Occurrence) | Workers Compensation and Employer's Liability ($1 Million Each Occurrence).</p>
+                </div>
+                 <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="wrench" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Fully Equipped</h3>
+                    <p class="text-slate-400">Our glaziers have their own Personal Protective Equipment (PPE) and the necessary tools for any job.</p>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="globe" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Nationwide Coverage</h3>
+                    <p class="text-slate-400">We have the ability and willingness to travel anywhere in the US to execute your project.</p>
+                </div>
+                 <div class="bg-slate-800 p-8 rounded-lg">
+                    <i data-lucide="check-circle" class="w-16 h-16 text-teal-500 mx-auto mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">Guaranteed Quality</h3>
+                    <p class="text-slate-400">We are committed to delivering flawless results that meet the highest industry standards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="section-title text-slate-900">Featured Projects</h2>
+                <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">Transforming designs into stunning glass realities.</p>
+            </div>
+
+            <!-- MODIFICATION START: Simplified grid with static images -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Project 1 -->
+                <div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-video">
+                        <img src="/img/viera-middle-school.jpeg" alt="Viera Middle School Project" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-bold text-slate-800">Viera Middle School</h3>
+                        <p class="text-slate-600">Viera, Florida</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-video">
+                        <img src="/img/ismaili-center-houston-exterior.webp" alt="The Ismaili Center" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-bold text-slate-800">The Ismaili Center</h3>
+                        <p class="text-slate-600">Houston, Texas</p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-video">
+                        <img src="/img/kelloggs/kelloggs-view-1.jpg" alt="Kellogg's Northgate Plaza Project" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-bold text-slate-800">Kellogg's Northgate Plaza</h3>
+                        <p class="text-slate-600">Rogers, Arkansas</p>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div>
+                    <div class="overflow-hidden rounded-lg shadow-lg aspect-video">
+                        <img src="/img/qts-data-center.jpeg" alt="QTS Data cente Project" class="w-full h-full object-cover">
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-xl font-bold text-slate-800">QTS Data center</h3>
+                        <p class="text-slate-600">Irving, Texas</p>
+                    </div>
+                </div>
+
+            </div>
+            <!-- MODIFICATION END -->
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6">
+             <div class="text-center mb-12">
+                <h2 class="section-title text-slate-900">Contact Us</h2>
+                <p class="mt-4 text-lg text-slate-600 max-w-3xl mx-auto">Ready to start your next project? Get in touch with us today.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-xl">
+                 <form action="https://formspree.io/f/YOUR_UNIQUE_ID" method="POST">
+                    <!-- Contact Info Section -->
+                    <div class="grid md:grid-cols-2 gap-x-8 gap-y-6">
+                        <div class="md:col-span-2">
+                           <h3 class="text-xl font-semibold text-slate-800">Contact Information</h3>
+                           <hr class="mt-2 mb-4">
+                        </div>
+                        <div>
+                            <label for="full-name" class="block text-sm font-semibold text-slate-700 mb-1">Full Name</label>
+                            <input type="text" id="full-name" name="full-name" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="John Doe" required>
+                        </div>
+                        <div>
+                            <label for="company" class="block text-sm font-semibold text-slate-700 mb-1">Company</label>
+                            <input type="text" id="company" name="company" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="Your Company Name">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-semibold text-slate-700 mb-1">Email</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="your@email.com" required>
+                        </div>
+                         <div>
+                            <label for="phone" class="block text-sm font-semibold text-slate-700 mb-1">Phone</label>
+                            <input type="tel" id="phone" name="phone" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="(555) 555-5555" required>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label for="service-interest" class="block text-sm font-semibold text-slate-700 mb-1">Service of Interest</label>
+                            <select id="service-interest" name="service-of-interest" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" required>
+                                <option value="" disabled selected>Select a service...</option>
+                                <option value="installation_fabrication">Glass Installation & Fabrication</option>
+                                <option value="labor_supply">Skilled Labor Supply</option>
+                                <option value="both">Both Services</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Project Details Section -->
+                    <div class="mt-10">
+                        <div class="md:col-span-2">
+                           <h3 class="text-xl font-semibold text-slate-800">Project Details</h3>
+                           <hr class="mt-2 mb-4">
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-x-8 gap-y-6">
+                            <div>
+                                <label for="project-type" class="block text-sm font-semibold text-slate-700 mb-1">Project Type</label>
+                                <select id="project-type" name="project-type" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500">
+                                    <option value="not_specified">Not Specified</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="residential">Residential</option>
+                                    <option value="industrial">Industrial</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="zip-code" class="block text-sm font-semibold text-slate-700 mb-1">Project Zip Code</label>
+                                <input type="text" id="zip-code" name="zip-code" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="e.g. 78701">
+                            </div>
+                             <div>
+                                <label for="start-date" class="block text-sm font-semibold text-slate-700 mb-1">Estimated Start Date</label>
+                                <input type="date" id="start-date" name="estimated-start-date" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="Select a date">
+                            </div>
+                             <div>
+                                <label for="duration" class="block text-sm font-semibold text-slate-700 mb-1">Estimated Duration</label>
+                                <input type="text" id="duration" name="estimated-duration" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="e.g., 4 weeks">
+                            </div>
+                             <div class="md:col-span-2">
+                                <label for="glaziers-needed" class="block text-sm font-semibold text-slate-700 mb-1">Number of Glaziers Needed <span class="text-slate-500 font-normal">(if applicable)</span></label>
+                                <input type="number" id="glaziers-needed" name="glaziers-needed" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="e.g., 5">
+                            </div>
+                            <div class="md:col-span-2">
+                                 <label for="job-description" class="block text-sm font-semibold text-slate-700 mb-1">Job Description</label>
+                                 <textarea id="job-description" name="job-description" rows="5" class="w-full p-3 border border-slate-300 rounded-md focus:ring-teal-500 focus:border-teal-500" placeholder="Briefly describe the scope of work, requirements, etc."></textarea>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Google reCAPTCHA Widget -->
+                    <div class="mt-8 flex justify-center">
+                        <div class="g-recaptcha" data-sitekey="6Lfvrm0rAAAAACjzE9x-JZZRpAcvW9SSgKp6ai5P"></div>
+                    </div>
+
+                    <div class="text-center mt-8">
+                        <button type="submit" class="bg-teal-600 text-white px-8 py-3 rounded-md text-lg font-semibold hover:bg-teal-700 transition duration-300 w-full sm:w-auto">Submit Request</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white">
+        <div class="container mx-auto px-6 py-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+                <div>
+                    <p class="text-lg font-bold">Ambz's Glass LLC.</p>
+                    <p class="text-sm text-slate-400">Excellence in every pane of glass.</p>
+                </div>
+                <div class="flex justify-center md:justify-end space-x-4">
+                     <!-- Facebook Icon -->
+                    <a href="https://www.facebook.com/profile.php?id=61577100214308" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white transition duration-300" aria-label="Facebook">
+                        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="text-center md:text-right mt-8 md:mt-0 col-span-1 md:col-span-1">
+                    <p class="text-sm text-slate-500">&copy; 2024 Ambz's Glass LLC. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button (Call Now) -->
+    <a href="tel:+128322268459" class="group fixed bottom-8 right-8 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition-transform duration-300 hover:scale-110 z-50 flex items-center justify-center">
+        <i data-lucide="phone" class="w-6 h-6"></i>
+        <span class="absolute right-full mr-4 px-2 py-1 bg-slate-700 text-white text-xs rounded-md opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
+            Call (832) 226-8459
+        </span>
+    </a>
+    
+    <script>
+        // JavaScript for mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>

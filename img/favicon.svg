@@ -1,0 +1,9 @@
+<svg viewBox="-100 -110 200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iconGradient" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#87e7d1" />
+      <stop offset="100%" stop-color="#28a9d6" />
+    </linearGradient>
+  </defs>
+  <path d="M 0 -100 L 86.6 -50 L 86.6 50 L 0 100 L -86.6 50 L -86.6 -50 Z M 0 -100 L 86.6 50 L -86.6 50 Z M 86.6 -50 L 0 100 L -86.6 -50 Z M 0 -100 L 0 100 M 86.6 -50 L -86.6 50 M 86.6 50 L -86.6 -50" stroke="url(#iconGradient)" stroke-width="7" fill="none" />
+</svg>
